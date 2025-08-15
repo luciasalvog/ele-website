@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Éle — Boutique Social Media Studio</title>
+  <meta name="description" content="Éle is a boutique social media studio helping small brands win on TikTok & Instagram with scroll‑stopping content and smart strategy." />
+  <meta property="og:title" content="Éle — Boutique Social Media Studio" />
+  <meta property="og:description" content="Scroll‑stopping content. Real results. Book a free 15‑min audit." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root{
+      --bg:#0b0b0c; --card:#121215; --muted:#bdbdc2; --text:#f6f7f9; --brand:#c7a7ff; --accent:#97f7da; --shadow:0 10px 30px rgba(0,0,0,.4);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Apple Color Emoji","Segoe UI Emoji";background:linear-gradient(180deg,var(--bg),#0f0f12);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.5px}
+    .logo-badge{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:var(--shadow)}
+    .nav a{opacity:.8;margin-left:16px}
+    .btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#0a0a0b;border:none;padding:12px 18px;border-radius:14px;font-weight:700;box-shadow:var(--shadow);transition:transform .08s ease}
+    .btn:hover{transform:translateY(-2px)}
+    .hero{padding:80px 0;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+    .hero h1{font-size:clamp(36px,5vw,56px);line-height:1.05;margin:0 0 14px}
+    .tag{display:inline-flex;gap:8px;align-items:center;background:#18181b;border:1px solid #232327;padding:6px 10px;border-radius:999px;color:var(--muted);font-size:12px;margin-bottom:18px}
+    .hero p{font-size:18px;color:var(--muted);max-width:46ch}
+    .hero-card{background:radial-gradient(1200px 600px at 80% -10%,rgba(151,247,218,.18),transparent),#111114;border:1px solid #232327;padding:24px;border-radius:20px;box-shadow:var(--shadow)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:var(--card);border:1px solid #232327;border-radius:18px;padding:18px;min-height:150px}
+    h2{font-size:28px;margin:8px 0 4px}
+    .muted{color:var(--muted)}
+    .list{display:grid;gap:10px;margin-top:12px}
+    .list li{list-style:none;background:#151518;border:1px solid #232327;padding:10px 12px;border-radius:12px}
+    .work{margin-top:60px}
+    .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .work-item{aspect-ratio:4/5;border-radius:16px;overflow:hidden;border:1px solid #232327;background:#0f0f12;display:flex;align-items:end;padding:12px}
+    .work-item span{background:rgba(0,0,0,.5);padding:6px 10px;border-radius:999px;font-size:12px}
+    .cta{margin:70px 0;background:linear-gradient(135deg,rgba(199,167,255,.14),rgba(151,247,218,.12));border:1px solid #232327;padding:24px;border-radius:22px;display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:center}
+    form{display:grid;gap:12px}
+    input,textarea{width:100%;background:#0e0e11;border:1px solid #2a2a33;color:var(--text);padding:12px 14px;border-radius:12px}
+    textarea{min-height:110px}
+    footer{border-top:1px solid #232327;margin-top:40px;padding:24px 0;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+    .tiny{font-size:12px;opacity:.9}
+    @media (max-width:900px){
+      .hero,.cta{grid-template-columns:1fr}
+      .grid,.work-grid{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:640px){
+      .grid,.work-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo"><span class="logo-badge"></span> Éle Studio</div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="#contact">Free 15‑min Audit</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="tag">Gen‑Z social studio • NYC / Remote</span>
+        <h1>Scroll‑stopping content. <br/>Real results.</h1>
+        <p>We help small brands punch above their weight on TikTok & Instagram—strategy, content, and light paid support that actually moves the needle.</p>
+        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="#contact">Book a free audit</a>
+          <a href="#work" class="muted">See recent work →</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="grid">
+          <div class="card">
+            <h3>+143%</h3>
+            <p class="muted">Avg. 90‑day reach growth</p>
+          </div>
+          <div class="card">
+            <h3>7.2% → 12.5%</h3>
+            <p class="muted">Engagement rate lift</p>
+          </div>
+          <div class="card">
+            <h3>3x</h3>
+            <p class="muted">Video views per post</p>
+          </div>
+        </div>
+        <p class="tiny" style="margin-top:10px">*Sample outcomes from recent client set. Results vary (and we aim higher).</p>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>What we do</h2>
+      <p class="muted">Pick a plan or build your own. No fluff, just work that performs.</p>
+      <div class="grid" style="margin-top:14px">
+        <div class="card">
+          <h3>Strategy Sprint</h3>
+          <ul class="list">
+            <li>Audience + competitor scan</li>
+            <li>90‑day content roadmap</li>
+            <li>Tone, hooks & series ideas</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Content Engine</h3>
+          <ul class="list">
+            <li>8–16 TikTok/IG Reels / mo</li>
+            <li>Copy + on‑screen captions</li>
+            <li>Posting & community mgmt</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Paid Lite</h3>
+          <ul class="list">
+            <li>Boosting top posts</li>
+            <li>Basic targeting & reports</li>
+            <li>UTM tracking setup</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="work">
+      <h2>Recent work</h2>
+      <p class="muted">A quick taste. Ask for the full deck.</p>
+      <div class="work-grid" style="margin-top:14px">
+        <div class="work-item"><span>Kidswear: +1.8M views</span></div>
+        <div class="work-item"><span>Beauty: 12.5% ER</span></div>
+        <div class="work-item"><span>Local café: sold out drop</span></div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <div>
+        <h2>Let’s make your socials hit.</h2>
+        <p class="muted">Tell us a bit and we’ll reply within 24 hours with ideas + next steps. Prefer to chat? <a href="https://calendly.com/" target="_blank" rel="noopener">Grab a 15‑min slot</a>.</p>
+      </div>
+      <form action="https://formspree.io/f/your-endpoint" method="POST">
+        <input name="name" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Email" required>
+        <input name="brand" placeholder="Brand / Website">
+        <textarea name="message" placeholder="What do you need help with?"></textarea>
+        <button class="btn" type="submit">Send inquiry →</button>
+        <span class="tiny">Or email <a href="mailto:hello@elestudio.co">hello@elestudio.co</a></span>
+      </form>
+    </section>
+
+    <footer>
+      <span>© <span id="year"></span> Éle Studio. All rights reserved.</span>
+      <span class="tiny">Privacy: we only use your info to reply. No spam, ever.</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear()
+    // Optional: lightweight analytics (paste your GA4 gtag below)
+    // window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');
+  </script>
+</body>
+</html>
